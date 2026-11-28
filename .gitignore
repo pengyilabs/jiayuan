@@ -23,3 +23,8 @@ build/
 # Design artifacts (screenshots, drawings)
 screenshot-*.png
 drawing-*.png
+
+# Local env (never commit)
+.env
+.env.local
+.env*.local
