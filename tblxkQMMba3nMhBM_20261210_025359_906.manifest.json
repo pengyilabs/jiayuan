@@ -1,0 +1,132 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblxkQMMba3nMhBM",
+  "rev": 2,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblxkQMMba3nMhBM_20261210_025359_906.ndjson",
+  "record_file_size_bytes": 302,
+  "manifest_file": "/workspace/tblxkQMMba3nMhBM_20261210_025359_906.manifest.json",
+  "columns": {
+    "AI posts this month": {
+      "field_id": "fldQhrs2A8",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 30,
+        "max": 30,
+        "avg": 30
+      },
+      "example": 30
+    },
+    "Account": {
+      "field_id": "fld6QWdpt6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 21
+      },
+      "example": "Example Agency (test)"
+    },
+    "Listings used": {
+      "field_id": "fldIYYA5Pt",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 12,
+        "max": 12,
+        "avg": 12
+      },
+      "example": 12
+    },
+    "MRR (CNY / month)": {
+      "field_id": "fld0maCeJm",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "332.5"
+    },
+    "Notes": {
+      "field_id": "fldjZnLpRc",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 61
+      },
+      "example": "Example row to demonstrate dashboard. Delete before real use."
+    },
+    "Plan": {
+      "field_id": "fldfM5zN6g",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        {
+          "id": "reczz28jY79FdwC1"
+        }
+      ]
+    },
+    "Seats": {
+      "field_id": "fldiljHBjY",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 5,
+        "max": 5,
+        "avg": 5
+      },
+      "example": 5
+    },
+    "Start date": {
+      "field_id": "fldT7h07QY",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "2026-12-10"
+    },
+    "Status": {
+      "field_id": "fldoc1Wiwh",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Active"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jYYeFN5fT"
+    }
+  }
+}

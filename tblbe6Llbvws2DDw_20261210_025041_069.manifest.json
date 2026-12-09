@@ -1,0 +1,146 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblbe6Llbvws2DDw",
+  "rev": 9,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 5,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblbe6Llbvws2DDw_20261210_025041_069.ndjson",
+  "record_file_size_bytes": 2989,
+  "manifest_file": "/workspace/tblbe6Llbvws2DDw_20261210_025041_069.manifest.json",
+  "columns": {
+    "Category": {
+      "field_id": "fldbTSJ4dN",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Email / SMS"
+      ]
+    },
+    "China Performance": {
+      "field_id": "fldclRSVYM",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Poor"
+      ]
+    },
+    "Entry Plan": {
+      "field_id": "fldIpUQk1Y",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "Pro"
+    },
+    "Entry Price (USD/mo)": {
+      "field_id": "fldIAiPtuY",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 1,
+        "min": 1,
+        "max": 25,
+        "avg": 12.75
+      },
+      "example": 5
+    },
+    "Free Tier": {
+      "field_id": "fldZwMJJdh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 83
+      },
+      "example": "14-day trial"
+    },
+    "Included Quota": {
+      "field_id": "fldMJgHjxc",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 51
+      },
+      "example": "Quote-based"
+    },
+    "Link": {
+      "field_id": "fldJIisaDC",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 102
+      },
+      "example": "[https://resend.com/pricing](https://resend.com/pricing)"
+    },
+    "Notes": {
+      "field_id": "fldS1P5Kgm",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 144
+      },
+      "example": "Duration-based pricing, not size-based. Polished adaptive streaming. China delivery is weak."
+    },
+    "Overage (USD per unit)": {
+      "field_id": "fldbTik4gj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 68
+      },
+      "example": "$0.90 per 1,000 emails"
+    },
+    "Pricing Unit": {
+      "field_id": "fldATVDoPC",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 32
+      },
+      "example": "per month"
+    },
+    "Vendor": {
+      "field_id": "fld3ov6A2c",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 17
+      },
+      "example": "Resend"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jUliG63b6"
+    }
+  }
+}

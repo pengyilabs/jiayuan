@@ -1,0 +1,137 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblk6OntoXwiy6jt",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 17,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblk6OntoXwiy6jt_20261210_025011_028.ndjson",
+  "record_file_size_bytes": 6393,
+  "manifest_file": "/workspace/tblk6OntoXwiy6jt_20261210_025011_028.manifest.json",
+  "columns": {
+    "Add-on": {
+      "field_id": "fldCzMGC5r",
+      "field_type": "checkbox",
+      "physical_type": "boolean",
+      "stats": {
+        "true_count": 1
+      },
+      "example": true
+    },
+    "Benefit": {
+      "field_id": "fldHHQfbuv",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 65
+      },
+      "example": "Turns hours of writing into minutes."
+    },
+    "Feature": {
+      "field_id": "fldWBAUO8L",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 33
+      },
+      "example": "Listing records"
+    },
+    "Module": {
+      "field_id": "fldvEeYIM4",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Dashboard"
+      ]
+    },
+    "Personas served": {
+      "field_id": "fldLLdTWmC",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 4,
+        "avg_length": 1.588235294117647
+      },
+      "example": [
+        "Agent"
+      ]
+    },
+    "Priority": {
+      "field_id": "fldrA67nvZ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "P0"
+      ]
+    },
+    "Pro": {
+      "field_id": "fldf7WzHpw",
+      "field_type": "checkbox",
+      "physical_type": "boolean",
+      "stats": {
+        "true_count": 16
+      },
+      "example": true
+    },
+    "Starter": {
+      "field_id": "fld7ZcM7VG",
+      "field_type": "checkbox",
+      "physical_type": "boolean",
+      "stats": {
+        "true_count": 12
+      },
+      "example": true
+    },
+    "Status": {
+      "field_id": "fldqhqpadn",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Planned"
+      ]
+    },
+    "What it does": {
+      "field_id": "fldZN150EX",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 93
+      },
+      "example": "Groups listings under buildings or projects."
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jY6vuI33n"
+    }
+  }
+}

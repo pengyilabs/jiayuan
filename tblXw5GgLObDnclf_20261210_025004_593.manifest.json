@@ -1,0 +1,84 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblXw5GgLObDnclf",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 9,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblXw5GgLObDnclf_20261210_025004_593.ndjson",
+  "record_file_size_bytes": 2198,
+  "manifest_file": "/workspace/tblXw5GgLObDnclf_20261210_025004_593.manifest.json",
+  "columns": {
+    "Benefit": {
+      "field_id": "fldwefUEaZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 59
+      },
+      "example": "Lower content cost per listing"
+    },
+    "Linked feature": {
+      "field_id": "flddIDY33a",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 31
+      },
+      "example": "Platform rule library"
+    },
+    "Persona": {
+      "field_id": "fldpUozFZS",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Agent"
+      ]
+    },
+    "Proof / metric": {
+      "field_id": "fldxAMqFTK",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 47
+      },
+      "example": "95% first-pass approval (v3 deck)"
+    },
+    "Type": {
+      "field_id": "fldA9Yaqro",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Cost"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jY77E0OQV"
+    }
+  }
+}
