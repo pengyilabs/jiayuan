@@ -41,9 +41,9 @@ export default function LoginPage() {
           <img className="brand-photo" src="/images/listings/villa1.jpg" alt="" />
           <div className="brand-veil"></div>
           <div className="brand-top">
-            <div className="brand-logo">加</div>
+            <div className="brand-logo">蜂</div>
             <h1 className="brand-name">{t('brand_name')}</h1>
-            <div className="brand-sub">HOME DIRECT</div>
+            <div className="brand-sub">AI Real Estate Workspace</div>
           </div>
           <p className="brand-tagline">{t('brand_tagline')}</p>
           <div className="brand-foot">{t('brand_foot')}</div>

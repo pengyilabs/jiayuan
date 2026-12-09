@@ -1,8 +1,8 @@
 export default {
   zh: {
-    brand_name: '加园地产团队',
-    brand_tagline: '房源、内容与团队协作，一站式地产工作台。选择身份，进入属于你的界面。',
-    brand_foot: '© 2026 HOME DIRECT · 加园地产',
+    brand_name: '房蜂',
+    brand_tagline: '面向房地产行业的 AI 多平台内容发布系统。房源、内容与团队协作，一站式地产工作台。',
+    brand_foot: '© 2026 房蜂 · Property Bee',
     eyebrow: '欢迎回来',
     title: '选择你的身份',
     sub: '请选择角色以进入对应工作台',
@@ -14,13 +14,13 @@ export default {
     agent_pick: '选择你的经纪人身份',
     agent_pick_empty: '暂无经纪人，请先由业主添加',
     agent_pick_back: '返回',
-    login_page_title: '登录 — 加园地产团队 · HOME DIRECT',
+    login_page_title: '登录 — 房蜂 · Property Bee',
   },
   en: {
-    brand_name: 'HOME DIRECT Team',
+    brand_name: 'Property Bee',
     brand_tagline:
-      'Listings, content and team collaboration in one real-estate workspace. Pick your role to enter your interface.',
-    brand_foot: '© 2026 HOME DIRECT Real Estate',
+      'AI-powered multi-platform content publishing for real estate. Listings, content and team collaboration in one workspace.',
+    brand_foot: '© 2026 Property Bee',
     eyebrow: 'Welcome back',
     title: 'Choose your role',
     sub: 'Select a role to enter the matching workspace',
@@ -32,13 +32,13 @@ export default {
     agent_pick: 'Choose which agent you are',
     agent_pick_empty: 'No agents yet — ask the owner to add one',
     agent_pick_back: 'Back',
-    login_page_title: 'Login — HOME DIRECT Team',
+    login_page_title: 'Login — Property Bee',
   },
   fr: {
-    brand_name: 'Équipe HOME DIRECT',
+    brand_name: 'Property Bee',
     brand_tagline:
-      "Annonces, contenu et collaboration d'équipe dans un espace de travail immobilier. Choisissez votre rôle pour entrer.",
-    brand_foot: '© 2026 HOME DIRECT Immobilier',
+      "Publication de contenu multi-plateforme assistée par IA pour l'immobilier. Annonces, contenu et collaboration d'équipe dans un espace unique.",
+    brand_foot: '© 2026 Property Bee Immobilier',
     eyebrow: 'Bon retour',
     title: 'Choisissez votre rôle',
     sub: "Sélectionnez un rôle pour accéder à l'espace correspondant",
@@ -50,13 +50,13 @@ export default {
     agent_pick: "Choisissez votre identité d'agent",
     agent_pick_empty: "Aucun agent — demandez au propriétaire d'en ajouter",
     agent_pick_back: 'Retour',
-    login_page_title: 'Connexion — Équipe HOME DIRECT',
+    login_page_title: 'Connexion — Property Bee',
   },
   es: {
-    brand_name: 'Equipo HOME DIRECT',
+    brand_name: 'Property Bee',
     brand_tagline:
-      'Listings, contenido y colaboración del equipo en un espacio de trabajo inmobiliario. Elige tu rol para entrar.',
-    brand_foot: '© 2026 HOME DIRECT Inmobiliaria',
+      'Publicación de contenido multiplataforma con IA para inmobiliarias. Listings, contenido y colaboración del equipo en un solo espacio.',
+    brand_foot: '© 2026 Property Bee Inmobiliaria',
     eyebrow: 'Bienvenido de nuevo',
     title: 'Elige tu rol',
     sub: 'Selecciona un rol para entrar al espacio correspondiente',
@@ -68,6 +68,6 @@ export default {
     agent_pick: 'Elige qué agente eres',
     agent_pick_empty: 'Sin agentes — pide al propietario que añada uno',
     agent_pick_back: 'Volver',
-    login_page_title: 'Acceso — Equipo HOME DIRECT',
+    login_page_title: 'Acceso — Property Bee',
   },
 };
