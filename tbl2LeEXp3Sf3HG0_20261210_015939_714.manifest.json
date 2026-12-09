@@ -1,0 +1,160 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tbl2LeEXp3Sf3HG0",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 12,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tbl2LeEXp3Sf3HG0_20261210_015939_714.ndjson",
+  "record_file_size_bytes": 4579,
+  "manifest_file": "/workspace/tbl2LeEXp3Sf3HG0_20261210_015939_714.manifest.json",
+  "columns": {
+    "Billing Unit": {
+      "field_id": "fld6X4ggiX",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 28
+      },
+      "example": "per GB"
+    },
+    "Category": {
+      "field_id": "fldri2jENc",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Auth"
+      ]
+    },
+    "Cost Item": {
+      "field_id": "fldRNqy0PJ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 32
+      },
+      "example": "Supabase – Pro plan"
+    },
+    "Monthly Cost (USD)": {
+      "field_id": "fldnINor2E",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "0"
+    },
+    "Notes": {
+      "field_id": "fldpqY2GBI",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 92
+      },
+      "example": "≈5,000 minutes watched per month."
+    },
+    "One-time Cost (USD)": {
+      "field_id": "fldUU1ubgk",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "Plan": {
+      "field_id": "fldntAPfXS",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "Pro"
+    },
+    "Qty / Month": {
+      "field_id": "fldQ0ESGP5",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 400,
+        "avg": 35.916666666666664
+      },
+      "example": 1
+    },
+    "Source": {
+      "field_id": "fldLawGEq4",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 60
+      },
+      "example": "[https://supabase.com/pricing](https://supabase.com/pricing)"
+    },
+    "Status": {
+      "field_id": "fldrOlWJ7H",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Active"
+      ]
+    },
+    "Unit Price (USD)": {
+      "field_id": "fld3lSlgH3",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 25,
+        "avg": 4.2712125
+      },
+      "example": 0
+    },
+    "Vendor": {
+      "field_id": "fldvBm1NW6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "Bunny"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jUlw75gwn"
+    }
+  }
+}
