@@ -1,6 +1,6 @@
 export default {
   zh: {
-    bg_page_title: '楼盘管理 — 加园地产 · HOME DIRECT',
+    bg_page_title: '楼盘管理 — 房蜂 · Property Bee',
     bg_eyebrow: '楼盘',
     bg_heading: '楼盘管理',
     bg_subheading: '维护楼盘档案、配套相册与单元信息，房源可关联到对应楼盘。',
@@ -54,7 +54,7 @@ export default {
     bg_empty_body: '新增一个楼盘，开始整理你的楼盘档案。',
   },
   en: {
-    bg_page_title: 'Buildings — HOME DIRECT',
+    bg_page_title: 'Buildings — Property Bee',
     bg_eyebrow: 'Buildings',
     bg_heading: 'Building management',
     bg_subheading:
@@ -109,7 +109,7 @@ export default {
     bg_empty_body: 'Add a building to start organizing your building portfolio.',
   },
   fr: {
-    bg_page_title: 'Immeubles — HOME DIRECT',
+    bg_page_title: 'Immeubles — Property Bee',
     bg_eyebrow: 'Immeubles',
     bg_heading: 'Gestion des immeubles',
     bg_subheading:
@@ -164,7 +164,7 @@ export default {
     bg_empty_body: 'Ajoutez un immeuble pour commencer à organiser votre portefeuille.',
   },
   es: {
-    bg_page_title: 'Edificios — HOME DIRECT',
+    bg_page_title: 'Edificios — Property Bee',
     bg_eyebrow: 'Edificios',
     bg_heading: 'Gestión de edificios',
     bg_subheading:

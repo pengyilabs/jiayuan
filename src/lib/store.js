@@ -132,7 +132,7 @@ const SEED = [
     agentIds: ['a-2', 'a-3'],
     ownerName: 'Wei Zhang',
     ownerPhone: '+1 416-555-0198',
-    notes: 'Owned by Chinese partner, managed by HOME DIRECT.',
+    notes: 'Owned by Chinese partner, managed by Property Bee.',
     updatedAt: '2026-11-03',
   },
   {

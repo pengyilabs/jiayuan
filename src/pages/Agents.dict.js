@@ -1,6 +1,6 @@
 export default {
   zh: {
-    ag_page_title: '经纪人管理 — 加园地产 · HOME DIRECT',
+    ag_page_title: '经纪人管理 — 房蜂 · Property Bee',
     ag_eyebrow: '团队',
     ag_heading: '经纪人管理',
     ag_subheading: '维护团队经纪人档案，房源可从这里选择负责人。',
@@ -25,7 +25,7 @@ export default {
     ag_delete_cancel: '保留'
   },
   en: {
-    ag_page_title: 'Agents — HOME DIRECT',
+    ag_page_title: 'Agents — Property Bee',
     ag_eyebrow: 'Team',
     ag_heading: 'Agents',
     ag_subheading: 'Maintain your team roster — listings pick their agents from here.',
@@ -50,7 +50,7 @@ export default {
     ag_delete_cancel: 'Keep'
   },
   fr: {
-    ag_page_title: 'Agents — HOME DIRECT',
+    ag_page_title: 'Agents — Property Bee',
     ag_eyebrow: 'Équipe',
     ag_heading: 'Agents',
     ag_subheading: 'Gérez les fiches de votre équipe — les annonces choisissent leurs agents ici.',
@@ -75,7 +75,7 @@ export default {
     ag_delete_cancel: 'Conserver'
   },
   es: {
-    ag_page_title: 'Agentes — HOME DIRECT',
+    ag_page_title: 'Agentes — Property Bee',
     ag_eyebrow: 'Equipo',
     ag_heading: 'Agentes',
     ag_subheading: 'Gestiona las fichas del equipo — los inmuebles eligen aquí a sus agentes.',

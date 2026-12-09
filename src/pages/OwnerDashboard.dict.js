@@ -2,11 +2,11 @@
 // Translations reused from the original static app's I18N table are kept verbatim.
 export default {
   zh: {
-    od_page_title: '数据看板 — 加园地产 · HOME DIRECT',
-    od_brand_name: '加园地产团队',
-    od_brand_mark: 'HOME DIRECT',
-    od_team_handle: '@jiayuanrealestate',
-    od_brand_foot: '© 2026 加园地产 · HOME DIRECT',
+    od_page_title: '数据看板 — 房蜂 · Property Bee',
+    od_brand_name: '房蜂团队',
+    od_brand_mark: 'Property Bee',
+    od_team_handle: '@propertybee',
+    od_brand_foot: '© 2026 房蜂 · Property Bee',
     od_nav_main: '主菜单',
     od_nav_dashboard: '数据看板',
     od_nav_feed: '帖子管理',
@@ -62,11 +62,11 @@ export default {
     od_empty_clear: '清除筛选'
   },
   en: {
-    od_page_title: 'Dashboard — HOME DIRECT',
-    od_brand_name: 'HOME DIRECT Team',
-    od_brand_mark: 'HOME DIRECT',
-    od_team_handle: '@jiayuanrealestate',
-    od_brand_foot: '© 2026 HOME DIRECT · 加园地产',
+    od_page_title: 'Dashboard — Property Bee',
+    od_brand_name: 'Property Bee Team',
+    od_brand_mark: 'Property Bee',
+    od_team_handle: '@propertybee',
+    od_brand_foot: '© 2026 Property Bee · 房蜂',
     od_nav_main: 'Main',
     od_nav_dashboard: 'Dashboard',
     od_nav_feed: 'Posts',
@@ -122,11 +122,11 @@ export default {
     od_empty_clear: 'Clear filters'
   },
   fr: {
-    od_page_title: 'Tableau de bord — HOME DIRECT',
-    od_brand_name: 'Équipe HOME DIRECT',
-    od_brand_mark: 'HOME DIRECT',
-    od_team_handle: '@jiayuanrealestate',
-    od_brand_foot: '© 2026 HOME DIRECT · 加园地产',
+    od_page_title: 'Tableau de bord — Property Bee',
+    od_brand_name: 'Équipe Property Bee',
+    od_brand_mark: 'Property Bee',
+    od_team_handle: '@propertybee',
+    od_brand_foot: '© 2026 Property Bee · 房蜂',
     od_nav_main: 'Principal',
     od_nav_dashboard: 'Tableau de bord',
     od_nav_feed: 'Publications',
@@ -182,11 +182,11 @@ export default {
     od_empty_clear: 'Réinitialiser'
   },
   es: {
-    od_page_title: 'Panel — HOME DIRECT',
-    od_brand_name: 'Equipo HOME DIRECT',
-    od_brand_mark: 'HOME DIRECT',
-    od_team_handle: '@jiayuanrealestate',
-    od_brand_foot: '© 2026 HOME DIRECT · 加园地产',
+    od_page_title: 'Panel — Property Bee',
+    od_brand_name: 'Equipo Property Bee',
+    od_brand_mark: 'Property Bee',
+    od_team_handle: '@propertybee',
+    od_brand_foot: '© 2026 Property Bee · 房蜂',
     od_nav_main: 'Principal',
     od_nav_dashboard: 'Panel',
     od_nav_feed: 'Publicaciones',
