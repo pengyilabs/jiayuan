@@ -1,0 +1,90 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblrDfT7WiRQleZs",
+  "rev": 4,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 3,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblrDfT7WiRQleZs_20261210_032502_613.ndjson",
+  "record_file_size_bytes": 524,
+  "manifest_file": "/workspace/tblrDfT7WiRQleZs_20261210_032502_613.manifest.json",
+  "columns": {
+    "Actual": {
+      "field_id": "fld979bGMs",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "30"
+    },
+    "Metric": {
+      "field_id": "fldQYm12gP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 12
+      },
+      "example": "Revenue"
+    },
+    "Notes": {
+      "field_id": "fld9p9DCGo",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 57
+      },
+      "example": "Active accounts vs plan target"
+    },
+    "Progress": {
+      "field_id": "fldUISRcou",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "0.25"
+    },
+    "Target": {
+      "field_id": "fldQSkWfub",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "120"
+    },
+    "Year": {
+      "field_id": "flddM1JZ8r",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 2027,
+        "max": 2027,
+        "avg": 2027
+      },
+      "example": 2027
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jYvcE4Ueo"
+    }
+  }
+}

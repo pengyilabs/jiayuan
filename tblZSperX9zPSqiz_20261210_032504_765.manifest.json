@@ -1,0 +1,230 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tblZSperX9zPSqiz",
+  "rev": 8,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 3,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tblZSperX9zPSqiz_20261210_032504_765.ndjson",
+  "record_file_size_bytes": 1939,
+  "manifest_file": "/workspace/tblZSperX9zPSqiz_20261210_032504_765.manifest.json",
+  "columns": {
+    "AI posts / month": {
+      "field_id": "fld4xYoKaS",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 500,
+        "avg": 200
+      },
+      "example": 0
+    },
+    "Expected gross margin (CNY / year)": {
+      "field_id": "fldt5bKSG0",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "0"
+    },
+    "Expected infra (CNY / year)": {
+      "field_id": "fldazNecqa",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "0"
+    },
+    "Expected revenue (CNY / year)": {
+      "field_id": "fld7gMm5mW",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "0"
+    },
+    "FX (CNY per USD)": {
+      "field_id": "fld0BvfiFH",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 7.1,
+        "max": 7.1,
+        "avg": 7.099999999999999
+      },
+      "example": 7.1
+    },
+    "Gross margin (CNY / year)": {
+      "field_id": "fldXbb4N5n",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "0"
+    },
+    "Included modules": {
+      "field_id": "fldhkPYpeV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 73
+      },
+      "example": "Extra listings, extra seats, video content, managed services"
+    },
+    "Infra cost (USD / month)": {
+      "field_id": "fldhBkd5C7",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 1,
+        "avg": 0.5
+      },
+      "example": 1
+    },
+    "Listings included": {
+      "field_id": "fldeagZhdK",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 60,
+        "avg": 23.333333333333332
+      },
+      "example": 0
+    },
+    "Margin %": {
+      "field_id": "fldHhDbPCl",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "0"
+    },
+    "Notes": {
+      "field_id": "fldfcLA63y",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 112
+      },
+      "example": "Pay-as-you-go; price per unit TBD."
+    },
+    "Plan": {
+      "field_id": "fldtgmjSG4",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "Pro"
+    },
+    "Platforms": {
+      "field_id": "fldjABvPLx",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 7,
+        "avg": 3.6666666666666665
+      },
+      "example": 4
+    },
+    "Price (CNY / year)": {
+      "field_id": "fldZhYRpGo",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 3990,
+        "avg": 1993.3333333333333
+      },
+      "example": 0
+    },
+    "Seats": {
+      "field_id": "fldBfGJq5H",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 5,
+        "avg": 2.3333333333333335
+      },
+      "example": 2
+    },
+    "Status": {
+      "field_id": "fldcoamshv",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Proposed"
+      ]
+    },
+    "Target customers (year 1)": {
+      "field_id": "fldzAQgP8V",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 1,
+        "min": 20,
+        "max": 100,
+        "avg": 60
+      },
+      "example": 20
+    },
+    "Target persona": {
+      "field_id": "fldbhi615b",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Agent"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jY79FdQUe"
+    }
+  }
+}
