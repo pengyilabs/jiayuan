@@ -1,0 +1,92 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tbl9mXIzzWEU6Xk0",
+  "rev": 4,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 5,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tbl9mXIzzWEU6Xk0_20261210_012727_574.ndjson",
+  "record_file_size_bytes": 2008,
+  "manifest_file": "/workspace/tbl9mXIzzWEU6Xk0_20261210_012727_574.manifest.json",
+  "columns": {
+    "Alternatives Considered": {
+      "field_id": "fldyFW7cIo",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 86
+      },
+      "example": "Pay for Pro from day one"
+    },
+    "Date": {
+      "field_id": "fldyOXpIDU",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-09T00:00:00.000+08:00",
+        "max": "2026-12-09T00:00:00.000+08:00"
+      },
+      "example": "2026-12-09T00:00:00.000+08:00"
+    },
+    "Decision": {
+      "field_id": "fldjvQFuOp",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 66
+      },
+      "example": "Do NOT host listing videos in Supabase Storage"
+    },
+    "Owner": {
+      "field_id": "flduaOC3Rl",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "Rob"
+    },
+    "Rationale": {
+      "field_id": "fldgUQUdo2",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 181
+      },
+      "example": "Cost should follow usage. Photos fit in 1 GB; only video forces a paid plan."
+    },
+    "Status": {
+      "field_id": "fldyM2dfEh",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "Open"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jUnyCD21J"
+    }
+  }
+}

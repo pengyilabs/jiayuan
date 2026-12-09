@@ -1,0 +1,69 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "APQmbzsGTaTGWlsWteGcou32n3b",
+  "table_id": "tbld0Z4HswyRNZ3d",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 4,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "/workspace/tbld0Z4HswyRNZ3d_20261210_012744_949.ndjson",
+  "record_file_size_bytes": 1225,
+  "manifest_file": "/workspace/tbld0Z4HswyRNZ3d_20261210_012744_949.manifest.json",
+  "columns": {
+    "Document": {
+      "field_id": "fldeNz6GtU",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 24
+      },
+      "example": "Project Brief"
+    },
+    "Link": {
+      "field_id": "fldpHFHecW",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 126
+      },
+      "example": "[https://pengyilabs.feishu.cn/docx/WiTGdH2w8oYfFxxbpVlcn0Ntnge](https://pengyilabs.feishu.cn/docx/WiTGdH2w8oYfFxxbpVlcn0Ntnge)"
+    },
+    "Purpose": {
+      "field_id": "fldh0qMRzP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 54
+      },
+      "example": "Photo pipeline and video hosting options"
+    },
+    "Updated": {
+      "field_id": "fldsbAzHfx",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-12-09T00:00:00.000+08:00",
+        "max": "2026-12-09T00:00:00.000+08:00"
+      },
+      "example": "2026-12-09T00:00:00.000+08:00"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28jUo52dUw1"
+    }
+  }
+}
